@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Status Colors */
+  --color-warning: #9a5b00;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #ffecd1;
+  --color-on-warning-container: #4d2c00;
+  --color-success: #0e6b47;
+  --color-on-success: #ffffff;
+  --color-success-container: #d1f7e5;
+  --color-on-success-container: #003822;
+
+  /* Light Palette Tokens from Stitch Design */
+  --color-light-primary: #00685f;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #008378;
+  --color-light-on-primary-container: #f4fffc;
+  --color-light-secondary: #3f6560;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #c2ebe3;
+  --color-light-on-secondary-container: #274d48;
+  --color-light-tertiary: #924628;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #ffdbce;
+  --color-light-on-tertiary-container: #591c02;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #f5faf8;
+  --color-light-on-background: #171d1c;
+  --color-light-surface: #f5faf8;
+  --color-light-surface-dim: #d6dbd9;
+  --color-light-surface-bright: #ffffff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f0f5f2;
+  --color-light-surface-container: #eaefed;
+  --color-light-surface-container-high: #e4e9e7;
+  --color-light-surface-container-highest: #dee4e1;
+  --color-light-on-surface: #171d1c;
+  --color-light-surface-variant: #d8e5e2;
+  --color-light-on-surface-variant: #3d4947;
+  --color-light-outline: #6d7a77;
+  --color-light-outline-variant: #bcc9c6;
+
+  /* Font Families */
+  --font-display: "Prompt", "Sarabun", sans-serif;
+  --font-headline: "Prompt", "Sarabun", sans-serif;
+  --font-title: "Prompt", "Sarabun", sans-serif;
+  --font-body: "Sarabun", sans-serif;
+  --font-label: "Sarabun", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: var(--color-light-primary);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #171d1c !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-full {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .print-sheet {
+    border: 1px solid #bcc9c6 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

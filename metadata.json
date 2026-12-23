@@ -1,0 +1,6 @@
+{
+  "name": "PharmCare Home",
+  "description": "พื้นที่ทำงานเภสัชกรรมเยี่ยมบ้านแบบ iPad Split-View สำหรับติดตามผู้ป่วยความเสี่ยงสูง บันทึก SOAP Note และสรุปผู้ป่วย 1 หน้า",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
